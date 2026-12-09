@@ -29,25 +29,7 @@ This is an independent, hands-on cybersecurity project developed in a controlled
 
 The lab follows a centralized security monitoring architecture.
 
-```text
-Windows Security Logs ──────┐
-                            │
-Sysmon Endpoint Logs ───────┤
-                            │
-Network Activity ───────────┼──> Splunk Enterprise
-                            │          |
-Simulated AWS CloudTrail ───┤          v
-                            │    SPL Detection Rules
-Website Authentication ─────┘          |
-                                       v
-                                 Security Alerts
-                                       |
-                                       v
-                               Alert Investigation
-                                       |
-                                       v
-                              Incident Documentation
-```
+![SOC Lab Architecture](SOC_Lab_Architecture.png)
 
 Different log sources generate security events that are collected and indexed in Splunk. Detection searches analyze these events for suspicious behavior, while scheduled alerts notify the analyst when predefined conditions are met.
 
