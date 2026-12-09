@@ -10,6 +10,16 @@ Splunk Enterprise was used as the centralized SIEM platform, where security even
 
 This is an independent, hands-on cybersecurity project developed in a controlled lab environment.
 
+## Project Resources
+
+| Resource | Description |
+|---|---|
+| [Technical Report](Cloud_Endpoint_Threat_Detection_Report.pdf) | Detailed implementation and investigation report |
+| [SOC Architecture](SOC_Lab_Architecture.png) | Security monitoring architecture and data flow |
+| [Detection Rules](Detection-Rules/) | Six reconstructed SPL detection queries |
+| [Project Evidence](Screenshots/) | Original lab screenshots, dashboards and triggered alerts |
+
+
 ## Lab Environment
 
 | Component | Configuration |
