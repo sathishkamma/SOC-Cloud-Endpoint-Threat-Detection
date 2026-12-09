@@ -1,0 +1,4 @@
+index=soc_lab EventCode=1
+| where match(Image,"(?i)powershell[.]exe$")
+| where match(CommandLine,"(?i)-enc(odedcommand)?[ ]")
+| table _time host User ParentImage CommandLine
