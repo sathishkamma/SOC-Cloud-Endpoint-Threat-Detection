@@ -1,0 +1,4 @@
+index=soc_lab eventName=AttachUserPolicy
+| spath path=requestParameters.policyArn output=policy
+| search policy="arn:aws:iam::aws:policy/AdministratorAccess"
+| table _time userIdentity.arn sourceIPAddress requestParameters.userName policy awsRegion
