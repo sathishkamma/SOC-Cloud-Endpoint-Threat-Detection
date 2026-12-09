@@ -1,0 +1,2 @@
+index=soc_lab EventCode=4698
+| table _time host SubjectUserName TaskName TaskContent
